@@ -1,0 +1,25 @@
+# Credenciais e chaves
+*.pem
+*.key
+.env
+
+# Logs
+*.log
+*.log.*
+logs/
+logs-temp/
+logs-processados/
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+
+# Arquivos compactados e relatórios gerados
+*.tar
+*.tar.gz
+log_stats_*.txt
+
+# Configurações locais
+.vscode/
+.idea/
